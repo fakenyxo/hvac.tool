@@ -6,6 +6,6 @@
 2. Mark exposed walls (30), glass (4) and partitions (6) in CAD. Save an ASCII DXF.
 3. Upload the marked drawing, check north and units, then export Excel.
 
-Drawing processing runs in your browser. For offline use, extract the repository ZIP and open index.html. Keep the Trace folder in place.
+Drawing processing runs in your browser. For offline use, extract the repository ZIP and open index.html. Keep the Envelop folder beside index.html.
 
-[Tracing source and licence](Envelop/Trace/Source.zip)
+[Tracing source and licence](Source.zip)

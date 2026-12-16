@@ -1,4 +1,4 @@
-Open [Room & Envelope](index.html) for marked drawings or [Trace AC rooms](Trace/index.html) to prepare room outlines. Keep the Trace subfolder in place.
+Open [Room & Envelope](index.html) for marked drawings or [Trace AC rooms](../index.html) to prepare room outlines. Keep the Envelop folder beside the main index.html file.
 
 # Room & Envelope
 
